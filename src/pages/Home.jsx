@@ -55,9 +55,10 @@ export default function Home() {
       <div className="relative z-10 mx-auto grid min-h-full max-w-6xl items-center gap-2 px-4 py-4 md:grid-cols-2 md:gap-6 md:py-6">
         {/* kolom teks */}
         <section className="order-2 md:order-1 flex flex-col items-center md:items-start text-center md:text-left gap-3 md:gap-4">
-          <Logo />
+          {/* <Logo /> */}
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-tinta">
-            Halo Teman-Teman!<br /><span className="text-[#E8384F]">Yuk, Belajar Makan Bergizi!</span>
+            Halo Teman-Teman!<br />
+            <span className="text-[#E8384F]">Yuk, Belajar Makan Bergizi!</span>
           </h1>
           <p className="text-lg md:text-xl text-tinta/80 max-w-md">
             Bertemu karakter makanan lucu, masuk ke dalam tubuh, dan temukan manfaat makanan sehat untuk badanmu.
@@ -73,11 +74,11 @@ export default function Home() {
               <ScanLine size={28} /> SCAN MAKANAN
             </button>
           </div>
-          <div className="flex items-center gap-3 rounded-full bg-white/80 px-4 py-2 border-2 border-white shadow">
+          {/* <div className="flex items-center gap-3 rounded-full bg-white/80 px-4 py-2 border-2 border-white shadow">
             <span className="font-semibold">Progres belajarmu</span>
             <div className="h-4 w-28 md:w-40 overflow-hidden rounded-full bg-slate-200"><div className="h-full bg-gradient-to-r from-[#5FCB6B] to-[#FFD43B] transition-all" style={{ width: `${Math.max(percent, 3)}%` }} /></div>
             <span className="font-bold">{percent}%</span>
-          </div>
+          </div> */}
         </section>
 
         {/* kolom maskot */}

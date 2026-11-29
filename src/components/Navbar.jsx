@@ -17,19 +17,19 @@ export function TopBar() {
         </span>
       </button>
 
-      {/* <div className="hidden md:flex items-center gap-3 flex-1 max-w-xs mx-4" title="Progres belajar">
+      <div className="hidden md:flex items-center gap-3 flex-1 max-w-xs mx-4" title="Progres belajar">
         <div className="flex-1 h-5 rounded-full bg-slate-200 overflow-hidden border-2 border-white shadow-inner" role="progressbar" aria-valuenow={percent} aria-valuemin={0} aria-valuemax={100} aria-label="Progres belajar">
           <div className="h-full rounded-full bg-gradient-to-r from-[#5FCB6B] to-[#FFD43B] transition-all duration-700" style={{ width: `${Math.max(percent, 4)}%` }} />
         </div>
         <span className="font-bold text-tinta w-12">{percent}%</span>
-      </div> */}
+      </div>
 
-      {/* <div className="flex items-center gap-2">
+      <div className="flex items-center gap-2">
         <div className="flex items-center gap-1 rounded-full bg-[#FFF3C4] px-3 py-1.5 font-bold text-[#B07A00] border-2 border-white shadow-sm" title="Bintang yang dikumpulkan" aria-label={`${progress.stars} bintang`}>
           <Star size={20} fill="#FFD43B" stroke="#E8A800" />
           <span>{progress.stars}</span>
         </div>
-        </div> */}
+        </div>
       <AudioControl />
     </header>
   )
